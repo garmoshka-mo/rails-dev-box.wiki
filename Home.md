@@ -1,3 +1,4 @@
 Welcome to the rails-dev-box wiki!
 
-[[Postgres]]
+* [[Postgres]]
+* [[Ubuntu service for rails]]
