@@ -1,0 +1,30 @@
+https://mikewilliamson.wordpress.com/2015/08/26/running-a-rails-app-with-systemd-and-liking-it/
+
+```
+vi /etc/systemd/system/niga.service
+```
+
+```
+[Unit]
+Description=MyApp
+Requires=network.target
+
+[Service]
+Type=simple
+User=vagrant
+Group=vagrant
+WorkingDirectory=/home/vagrant/repos/foodora
+ExecStart=/bin/bash -lc 'rails s -b0'
+TimeoutSec=30
+RestartSec=15s
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```
+systemctl status niga.service
+systemctl daemon-reload
+systemctl status niga.service
+```
