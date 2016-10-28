@@ -24,7 +24,8 @@ WantedBy=multi-user.target
 ```
 
 ```
-systemctl status niga.service
 systemctl daemon-reload
 systemctl status niga.service
+systemctl enable niga.service
+systemctl start niga.service
 ```
