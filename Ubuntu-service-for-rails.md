@@ -1,4 +1,5 @@
 https://mikewilliamson.wordpress.com/2015/08/26/running-a-rails-app-with-systemd-and-liking-it/
+https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs
 
 ```
 vi /etc/systemd/system/niga.service
@@ -28,4 +29,10 @@ systemctl daemon-reload
 systemctl status niga.service
 systemctl enable niga.service
 systemctl start niga.service
+```
+
+## check logs, issues
+
+```
+journalctl
 ```
