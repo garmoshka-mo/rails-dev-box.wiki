@@ -34,5 +34,5 @@ systemctl start niga.service
 ## check logs, issues
 
 ```
-journalctl
+sudo journalctl -u niga.service
 ```
